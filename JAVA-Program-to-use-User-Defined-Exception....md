@@ -1,6 +1,6 @@
 class InvalidMarksException extends Exception<br>
 {<br>
-	InvalidMarksException(String str)
+<t>	InvalidMarksException(String str)
 	{
 		super(str);
 	}
