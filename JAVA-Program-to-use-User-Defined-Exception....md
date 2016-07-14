@@ -1,5 +1,5 @@
-class InvalidMarksException extends Exception
-{
+class InvalidMarksException extends Exception<br>
+{<br>
 	InvalidMarksException(String str)
 	{
 		super(str);
@@ -58,7 +58,9 @@ class Test
 
 
 
-/* OUTPUT -
+
+
+OUTPUT -
 
 $ javac Test.java
 $ java Test
@@ -69,9 +71,7 @@ Mark    : 90
 
 Roll No.: 2
 Name    : Vaibhav Sharma
-**InvalidMarksException: Marks Are Invalid...**   // InvalidMarksException is User-defined...
+InvalidMarksException: Marks Are Invalid...
 	at Student.yourMarks(Test.java:31)
 	at Test.main(Test.java:55)
 $ 
-
-*/
