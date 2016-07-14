@@ -1,3 +1,1 @@
-### **_Welcome to the Harshal's wiki!> 
-***
-_**
+### **_> Welcome to Harshal's Wiki_**
